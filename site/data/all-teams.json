@@ -131,7 +131,6 @@
 {"number":302,"name":"The Dragons","school":"Lake Orion High School","city":"Lake Orion","state":"Michigan","country":"USA","rookieYear":1999,"lat":42.7663,"lon":-83.278,"loc":"postcode"},
 {"number":303,"name":"T.E.S.T. Robotics","school":"Bridgewater Raritan High Sch","city":"Bridgewater","state":"New Jersey","country":"USA","rookieYear":1999,"lat":40.5932,"lon":-74.6195,"loc":"postcode"},
 {"number":308,"name":"Monsters","school":"Walled Lake Western High Sch & Walled Lake Northern High Sch & Walled Lake Central High Sch","city":"Walled Lake","state":"Michigan","country":"USA","rookieYear":1999,"lat":42.5512,"lon":-83.4774,"loc":"postcode"},
-{"number":314,"name":"The Megatron Oracles","school":"Carman Ainsworth High School","city":"Flint","state":"Michigan","country":"USA","rookieYear":1999,"lat":43.0259,"lon":-83.7707,"loc":"school"},
 {"number":316,"name":"LUNATECS","school":"Family/Community","city":"Carneys Point","state":"New Jersey","country":"USA","rookieYear":1999,"lat":39.707,"lon":-75.4467,"loc":"postcode"},
 {"number":319,"name":"Big Bad Bob","school":"Prospect Mountain High School","city":"Alton","state":"New Hampshire","country":"USA","rookieYear":1999,"lat":43.4364,"lon":-71.2133,"loc":"school"},
 {"number":321,"name":"RoboLancers","school":"Central High School","city":"Philadelphia","state":"Pennsylvania","country":"USA","rookieYear":1999,"lat":40.0374,"lon":-75.1506,"loc":"school"},
@@ -2421,6 +2420,7 @@
 {"number":7808,"name":"Kalkaska Dragoneers","school":"Kalkaska High School","city":"Kalkaska","state":"Michigan","country":"USA","rookieYear":2019,"lat":44.7366,"lon":-85.1877,"loc":"school"},
 {"number":7809,"name":"FROST BYTE Robotics","school":"Bangor High School","city":"Bangor","state":"Michigan","country":"USA","rookieYear":2019,"lat":42.3049,"lon":-86.1166,"loc":"postcode"},
 {"number":7810,"name":"Eagle Robotics","school":"Oakridge High School","city":"Muskegon","state":"Michigan","country":"USA","rookieYear":2019,"lat":43.2473,"lon":-86.1097,"loc":"school"},
+{"number":7813,"name":"New Haven RoboRaptors","school":"New Haven High School","city":"New Haven","state":"Michigan","country":"USA","rookieYear":2019,"lat":42.7248,"lon":-82.79,"loc":"school"},
 {"number":7814,"name":"RV Gearheads","school":"River Valley Middle High Sch","city":"Three Oaks","state":"Michigan","country":"USA","rookieYear":2019,"lat":41.8225,"lon":-86.6166,"loc":"postcode"},
 {"number":7818,"name":"Williamston High School Vespidae","school":"Williamston High School","city":"Williamston","state":"Michigan","country":"USA","rookieYear":2019,"lat":42.7,"lon":-84.2764,"loc":"school"},
 {"number":7833,"name":"FALCONS","school":"Forest Hill Cmty High School","city":"West Palm Beach","state":"Florida","country":"USA","rookieYear":2019,"lat":26.715,"lon":-80.053,"loc":"city"},
@@ -3458,7 +3458,7 @@
 {"number":11284,"name":"ETERNAL","school":"ÖZEL BAHÇEŞEHİR KOLEJİ","city":"TÜRKİYE","state":"Elazig","country":"Türkiye","rookieYear":2026,"lat":38.358,"lon":38.303,"loc":"city"},
 {"number":11285,"name":"Purple Autobots","school":"CS Brown High - STEM Program","city":"Winton","state":"North Carolina","country":"USA","rookieYear":2026,"lat":36.3852,"lon":-76.9425,"loc":"postcode"},
 {"number":11287,"name":"Canton Rising Stars","school":"Canton Career Center","city":"Canton","state":"Mississippi","country":"USA","rookieYear":2026,"lat":32.6393,"lon":-90.0075,"loc":"postcode"},
-{"number":11296,"name":"Merced Fusion Robotics","school":"El Capitan High & Merced High","city":"Merced","state":"California","country":"USA","rookieYear":2026,"lat":37.2992,"lon":-120.4749,"loc":"postcode"},
+{"number":11296,"name":"Garcia's Minions","school":"El Capitan High & Merced High","city":"Merced","state":"California","country":"USA","rookieYear":2026,"lat":37.2992,"lon":-120.4749,"loc":"postcode"},
 {"number":11297,"name":"Iron Corsairs","school":"Lumberton Senior High","city":"Lumberton","state":"North Carolina","country":"USA","rookieYear":2026,"lat":34.6465,"lon":-78.9989,"loc":"school"},
 {"number":11300,"name":"ZENITH","school":"Özel Tema Park Bahçeşehir Koleji Anadolu Lisesi","city":"İstanbul","state":"Istanbul","country":"Türkiye","rookieYear":2026,"lat":41.006,"lon":28.976,"loc":"city"},
 {"number":11302,"name":"Prototype","school":"Canadian Association for Robotics, AI and Technology","city":"Richmond","state":"British Columbia","country":"Canada","rookieYear":2026,"lat":49.1782,"lon":-123.1442,"loc":"postcode"},
@@ -3657,7 +3657,7 @@
 {"number":11989,"name":"Bunny Blitz","school":"Home School","city":"Woodbine","state":"Georgia","country":"USA","rookieYear":2027,"lat":30.9003,"lon":-81.6677,"loc":"postcode"},
 {"number":11990,"name":"Ingenium Panthers","school":"Somerset Academy Middle School","city":"Pembroke Pines","state":"Florida","country":"USA","rookieYear":2027,"lat":26.0158,"lon":-80.426,"loc":"school"},
 {"number":11997,"name":"Hootin Hardware","school":"Chalmette High School","city":"Chalmette","state":"Louisiana","country":"USA","rookieYear":2027,"lat":29.9364,"lon":-89.9544,"loc":"school"},
-{"number":11999,"name":"STEM Star","school":"Family/Community","city":"Shanghai","state":"Shanghai","country":"China","rookieYear":2027,"lat":31.232,"lon":121.469,"loc":"city"},
+{"number":11999,"name":"STEMSTAR","school":"Family/Community","city":"Shanghai","state":"Shanghai","country":"China","rookieYear":2027,"lat":31.232,"lon":121.469,"loc":"city"},
 {"number":12000,"name":"Spill The Code","school":"Family/Community","city":"Mississauga","state":"Ontario","country":"Canada","rookieYear":2027,"lat":43.5603,"lon":-79.7091,"loc":"postcode"},
 {"number":12001,"name":"Messiah Montessori School","school":"Messiah Montessori School","city":"Houma","state":"Louisiana","country":"USA","rookieYear":2027,"lat":29.6074,"lon":-90.7824,"loc":"postcode"},
 {"number":12004,"name":"ACEROBOTS","school":"JÓVENES UNIDOS POR LA TECNOLOGÍA A.C.C","city":"Monterrey","state":"Nuevo León","country":"Mexico","rookieYear":2027,"lat":25.68,"lon":-100.315,"loc":"city"},
@@ -3850,6 +3850,7 @@
 {"number":12584,"name":"Weldon Middle-High School","school":"Weldon STEM High School Career Academies","city":"Weldon","state":"North Carolina","country":"USA","rookieYear":2027,"lat":36.427,"lon":-77.597,"loc":"city"},
 {"number":12585,"name":"Roanoke Valley Early College","school":"Roanoke Valley Early College","city":"Weldon","state":"North Carolina","country":"USA","rookieYear":2027,"lat":36.427,"lon":-77.597,"loc":"city"},
 {"number":12591,"name":"New Dawn Aces","school":"New Dawn Academy of Warren","city":"Sterling Heights","state":"Michigan","country":"USA","rookieYear":2027,"lat":42.58,"lon":-83.03,"loc":"city"},
-{"number":12596,"name":"Alma Robotics","school":"Alma Senior High School","city":"Alma","state":"Michigan","country":"USA","rookieYear":2027,"lat":43.379,"lon":-84.66,"loc":"city"}
+{"number":12596,"name":"Alma Robotics","school":"Alma Senior High School","city":"Alma","state":"Michigan","country":"USA","rookieYear":2027,"lat":43.379,"lon":-84.66,"loc":"city"},
+{"number":12599,"name":"Central Lee Cyberhawks","school":"Central Lee High School","city":"Donnellson","state":"Iowa","country":"USA","rookieYear":2027,"lat":40.643,"lon":-91.565,"loc":"city"}
 ]
 }
