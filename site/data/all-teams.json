@@ -3845,6 +3845,7 @@
 {"number":12570,"name":"Flex High School","school":"Flex High Burton","city":"Flint","state":"Michigan","country":"USA","rookieYear":2027,"lat":43.016,"lon":-83.69,"loc":"city"},
 {"number":12572,"name":"East Forsyth Team","school":"East Forsyth High","city":"Kernersville","state":"North Carolina","country":"USA","rookieYear":2027,"lat":36.12,"lon":-80.074,"loc":"city"},
 {"number":12575,"name":"CALVARY SCHOOL","school":"Calvary City Christian Academy & Preschool","city":"Orlando","state":"Florida","country":"USA","rookieYear":2027,"lat":28.542,"lon":-81.379,"loc":"city"},
+{"number":12577,"name":"Dolphins","school":"Ocracoke School","city":"Ocracoke","state":"North Carolina","country":"USA","rookieYear":2027,"lat":35.1118,"lon":-75.9782,"loc":"school"},
 {"number":12580,"name":"Steel Stallions","school":"Amos Alonzo Stagg High School","city":"Palos Hills","state":"Illinois","country":"USA","rookieYear":2027,"lat":41.6861,"lon":-87.8184,"loc":"school"},
 {"number":12582,"name":"Robocats","school":"Riverside Academy West Campus","city":"Dearborn","state":"Michigan","country":"USA","rookieYear":2027,"lat":42.322,"lon":-83.176,"loc":"city"},
 {"number":12584,"name":"Weldon Middle-High School","school":"Weldon STEM High School Career Academies","city":"Weldon","state":"North Carolina","country":"USA","rookieYear":2027,"lat":36.427,"lon":-77.597,"loc":"city"},
