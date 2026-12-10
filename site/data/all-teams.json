@@ -289,7 +289,7 @@
 {"number":854,"name":"Iron Bears","school":"Martingrove Collegiate Institute","city":"Etobicoke","state":"Ontario","country":"Canada","rookieYear":2002,"lat":43.674,"lon":-79.5605,"loc":"school"},
 {"number":857,"name":"Superior Roboworks","school":"Houghton High School","city":"Houghton","state":"Michigan","country":"USA","rookieYear":2002,"lat":47.1093,"lon":-88.5649,"loc":"school"},
 {"number":858,"name":"Demons Robotics","school":"Wyoming High School","city":"Wyoming","state":"Michigan","country":"USA","rookieYear":2002,"lat":42.9095,"lon":-85.7012,"loc":"school"},
-{"number":862,"name":"Lightning Robotics 862","school":"Canton High School & Salem High School & Plymouth High School","city":"Canton","state":"Michigan","country":"USA","rookieYear":2002,"lat":42.3318,"lon":-83.4776,"loc":"postcode"},
+{"number":862,"name":"Lightning Robotics","school":"Canton High School & Salem High School & Plymouth High School","city":"Canton","state":"Michigan","country":"USA","rookieYear":2002,"lat":42.3318,"lon":-83.4776,"loc":"postcode"},
 {"number":865,"name":"WARP7","school":"WARP7","city":"Toronto","state":"Ontario","country":"Canada","rookieYear":2002,"lat":43.658,"lon":-79.4745,"loc":"postcode"},
 {"number":867,"name":"Absolute Value","school":"Arcadia High","city":"Arcadia","state":"California","country":"USA","rookieYear":2002,"lat":34.1296,"lon":-118.0364,"loc":"school"},
 {"number":868,"name":"TechHOUNDS","school":"Carmel Senior High School","city":"Carmel","state":"Indiana","country":"USA","rookieYear":2002,"lat":39.9676,"lon":-86.1602,"loc":"postcode"},
