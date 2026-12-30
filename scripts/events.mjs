@@ -10,21 +10,14 @@
 // updater only does it every few hours rather than on every run.
 
 import { writeFile, readFile } from 'node:fs/promises';
+import { getJson } from './api.mjs';
 
 const EVENTS_FILE = new URL('../site/data/events.json', import.meta.url);
-
-async function get(api, auth, path) {
-  const res = await fetch(`${api}/${path}`, {
-    headers: { Authorization: `Basic ${auth}`, Accept: 'application/json' },
-  });
-  if (!res.ok) throw new Error(`FRC API ${path}: HTTP ${res.status}`);
-  return res.json();
-}
 
 async function eventTeamNumbers(api, auth, season, code) {
   const numbers = [];
   for (let page = 1, pageTotal = 1; page <= pageTotal && page <= 20; page++) {
-    const body = await get(api, auth, `${season}/teams?eventCode=${encodeURIComponent(code)}&page=${page}`);
+    const body = await getJson(api, auth, `${season}/teams?eventCode=${encodeURIComponent(code)}&page=${page}`);
     pageTotal = body.pageTotal ?? 1;
     for (const t of body.teams ?? []) numbers.push(t.teamNumber);
   }
@@ -53,7 +46,7 @@ export async function eventsFileExists() {
 
 // The raw event list for a season, as the API returns it.
 export async function fetchEventList({ api, auth, season }) {
-  const body = await get(api, auth, `${season}/events`);
+  const body = await getJson(api, auth, `${season}/events`);
   const list = body.Events ?? body.events;
   if (!Array.isArray(list)) throw new Error('FRC API: unexpected events response');
   return list;
