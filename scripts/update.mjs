@@ -9,6 +9,7 @@
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { getJson } from './api.mjs';
 import { openGeocoder } from './geocode.mjs';
 import { refreshEvents, eventsFileExists, fetchEventList, eventRecords } from './events.mjs';
 
@@ -31,14 +32,13 @@ const clean = (s) => (s ?? '').toString().replace(/\s+/g, ' ').trim();
 async function fetchSeason(season, auth) {
   const teams = [];
   for (let page = 1, pageTotal = 1; page <= pageTotal; page++) {
-    const res = await fetch(`${API}/${season}/teams?page=${page}`, {
-      headers: { Authorization: `Basic ${auth}`, Accept: 'application/json' },
-    });
-    if (res.status === 400 || res.status === 404) {
-      throw new SeasonUnavailable(`season ${season}: HTTP ${res.status}`);
+    let body;
+    try {
+      body = await getJson(API, auth, `${season}/teams?page=${page}`);
+    } catch (e) {
+      if (e.status === 400 || e.status === 404) throw new SeasonUnavailable(`season ${season}: HTTP ${e.status}`);
+      throw e;
     }
-    if (!res.ok) throw new Error(`FRC API ${season} page ${page}: HTTP ${res.status}`);
-    const body = await res.json();
     if (!Array.isArray(body.teams)) throw new Error('FRC API: unexpected response shape');
     pageTotal = body.pageTotal ?? 1;
     teams.push(...body.teams);
